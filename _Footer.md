@@ -8,4 +8,4 @@
 주요 변경 사항
  * 브랜치 구성 완료
  * 파일 생성 완료
- * 인터페이스 설계 완료 -> 구현 해야 함 [Issue #2](https://github.com/
+ * 인터페이스 설계 완료 -> 구현 해야 함 [Issue #2](https://github.com/haninsuJB/GH_Features/wiki)
